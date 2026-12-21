@@ -1,11 +1,11 @@
 # skillpack-infrastructure-pivoting-ko
 
-Vineyard의 **Infrastructure pivoting (Korean, under test)** Skill Pack 한국어판입니다. 레지스트리에 실험판으로 게시되어 있습니다. 인프라 지표(IP·도메인·인증서) 하나로 시작해 연결된 인프라 범위로 확장하고, 공유 속성이 실제 연결인지 판별하여 추가적인 연관 인프라를 찾아내는 텍스트 조사 플레이북입니다.
+Vineyard의 **Infrastructure pivoting (Korean)** Skill Pack 한국어판입니다. 인프라 지표(IP·도메인·인증서) 하나로 시작해 연결된 인프라 범위로 확장하고, 공유 속성이 실제 연결인지 판별하여 추가적인 연관 인프라를 찾아내는 텍스트 조사 플레이북입니다.
 
 | 항목 | 값 |
 | --- | --- |
 | 식별자 | `run.vineyard.skillpacks.infra_pivot_ko` |
-| 버전 | `0.2.0` |
+| 버전 | `0.9.0` |
 | 적용 대상 | `infrastructure.ip_address`, `infrastructure.domain`, `infrastructure.certificate`, `infrastructure.autonomous_system` |
 | 필요 | — |
 
@@ -63,13 +63,13 @@ Vineyard의 **Infrastructure pivoting (Korean, under test)** Skill Pack 한국�
 - 번역 기준일: 2026-11-06
 - 2026-12-02: `source-check` 섹션 추가. 한국어로 먼저 작성한 뒤 영문판에 반영했습니다.
 - 2026-12-03: 2.5.0의 `summary`/페이지 `description`, 2.5.1의 추적 ID 규칙, 2.6.0의 `source-check`를 반영했습니다. `scripts/validate.py`도 두 가지 문서 형태(요약+페이지 / 레거시 한 줄)를 검사하도록 맞췄습니다.
-- 팩 제목은 번역하지 않고 `Infrastructure pivoting (Korean, under test)`로 둡니다. `under test`는 레지스트리에 실험판으로 게시된 상태를 표시합니다.
+- 팩 제목은 번역하지 않고 `Infrastructure pivoting (Korean)`로 둡니다.
 - 섹션 제목(`#`, `##`)은 영어로 통일하고, 본문만 한국어로 옮깁니다.
 - 섹션 id, 엣지 레이블, 필드명, 도구 이름은 원문 그대로 둡니다. 앱과 기존 그래프가 그 문자열을 기준으로 동작하고, 영문판과 한국어판을 함께 써도 레이블이 갈라지지 않게 하기 위해서입니다.
 
 ## Testing and installation
 
-레지스트리에 `run.vineyard.skillpacks.infra_pivot_ko`로 게시되어 있습니다. 앱의 Marketplace에서 **Infrastructure pivoting (Korean, under test)** 를 설치하거나, 다음으로 테스트합니다.
+레지스트리에 `run.vineyard.skillpacks.infra_pivot_ko`로 게시되어 있습니다. 앱의 Marketplace에서 **Infrastructure pivoting (Korean)** 를 설치하거나, 다음으로 테스트합니다.
 
 - 저장소: https://github.com/Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean
 - JSON을 프로젝트의 **Run ▸ Skill packs ▸ Import skill pack…**으로 가져오기. `run.vineyard` 식별자는 가져올 때 `local.project.skillpacks.*` 사본으로 바뀌므로, 테스트에서는 바뀐 식별자나 표시 이름으로 엽니다.

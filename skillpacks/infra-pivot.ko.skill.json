@@ -1,11 +1,11 @@
 {
   "content_type": "vineyard:skillpack",
   "identifier": "run.vineyard.skillpacks.infra_pivot_ko",
-  "name": "Infrastructure pivoting (Korean, under test)",
+  "name": "Infrastructure pivoting (Korean)",
   "summary": "IP·도메인·인증서 하나에서 연결된 인프라를 한 홉씩 검증하며 확장한다.",
   "description": "IP 주소, 도메인, 인증서 하나를 가진 분석가가 그 주변 인프라를 한 홉씩 검증하고, 두 지표가 같은 운영자인지 / 단순히 같은 사업자만 공유하는지 판단하도록 돕는 플레이북이다.\n\n**하지 않는 것:** \"same actor\"나 \"operated by\"를 결론으로 내리지 않는다(엣지는 관측에 맞춰 레이블을 붙이고, 결론은 분석가가 낸다). 사람, 계정, 핸들, 이메일 주소를 따라가지 않는다(해당 작업은 Account & identity pivoting이 수행한다).\n\n**주요 주의:** 공유 사업자는 공유 운영자가 아니다. 하이퍼스케일러 AS, CDN 엣지(프론트), 관리형 DNS, 주류 메일 제품, 흔한 CA는 아무도 묶지 못하며, 같은 IP로 리졸브되는 도메인은 후보다.\n\n**대상에 닿는 확인:** 패시브(비접촉) 홉은 제3자 서비스만 조회한다. `cdn-origin`의 능동 확인(직접 요청, 포트 스윕, Zone Transfer 시도, traceroute)은 분석가의 명시적 지시가 있을 때만, 분석가가 테스트 권한을 가진 대상에만 실행한다.\n\n**출처:** https://github.com/Vineyard-Intelligence/skillpack-infrastructure-pivoting. 라이선스: MIT.",
   "author": "VINEYARD",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "applies_to": [
     "infrastructure.ip_address",
     "infrastructure.domain",
